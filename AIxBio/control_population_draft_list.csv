@@ -1,0 +1,45 @@
+name,apparent_niche,source,note
+Abhijit Poddar,global health security leadership/policy,PubMed Health Security 2025,
+S R Rao,global health security leadership/policy,PubMed Health Security 2025,
+Nir Eyal,metagenomic surveillance/pandemic ethics,PubMed Health Security 2024,co-authored with Esvelt (treated) - review for institutional overlap before inclusion
+Jane Bambauer,metagenomic surveillance/law,PubMed Health Security 2024,co-authored with Esvelt (treated) - review before inclusion
+Maria Magdalena Guraiib,dual-use research ethics/WHO ethics committees,PubMed Health Security 2024,
+Anna Laura Ross,dual-use research ethics/WHO,PubMed Health Security 2024,
+Andreas Frewer,dual-use research ethics,PubMed Health Security 2024,
+Dominique Sprumont,dual-use research ethics,PubMed Health Security 2024,
+Ehsan Shamsi Gooshki,dual-use research ethics,PubMed Health Security 2024,
+Joan Dzenowagis,dual-use research ethics/WHO,PubMed Health Security 2024,
+Andreas Alois Reis,dual-use research ethics/WHO,PubMed Health Security 2024,
+James W Le Duc,traditional biosecurity/virology,PubMed Health Security 2024,
+Scott C Weaver,traditional biosecurity/virology,PubMed Health Security 2024,
+David R Gillum,biosafety/biosecurity governance (lab practitioner),PubMed Health Security 2024,
+Antony Schwartz,biosafety/biosecurity governance (lab practitioner),PubMed Health Security 2024,
+Randy A Albrecht,biosafety/biosecurity governance (lab practitioner),PubMed Health Security 2024,
+Jamie K Reaser,ecological/agricultural biosecurity,PubMed Health Security 2024,distinct sub-niche from AIxBio corpus - good diversity candidate
+Rohit A Chitale,ecological/agricultural biosecurity,PubMed Health Security 2024,
+Gary M Tabor,ecological/agricultural biosecurity,PubMed Health Security 2024,
+Peter J Hudson,ecological/agricultural biosecurity,PubMed Health Security 2024,
+Raina K Plowright,ecological/agricultural biosecurity,PubMed Health Security 2024,
+Piers Millett,biosecurity governance/synbio,PubMed Health Security 2023,long-standing biosecurity-governance figure predating AIxBio
+Kathryn R Brink,biosecurity governance/taxonomic screening,PubMed Health Security 2023,
+Shayna Korol,state bioweapons-risk policy,PubMed Health Security 2023,NTI co-author - review institutional-funding overlap before inclusion
+Angela Kane,state bioweapons-risk policy/former UN,PubMed Health Security 2023,NTI co-author - review institutional-funding overlap before inclusion
+Ryan S Houser,biosafety/biosecurity (Ukraine case study),PubMed Health Security 2023,
+Robert August Dettmann,biorisk management practitioner,PubMed Health Security 2022,
+Erin Lauer,biorisk management practitioner,PubMed Health Security 2022,
+Kenneth Oye,gene drive/synbio governance,PubMed Health Security 2022,
+Rebecca Mackelprang,agricultural/crop biosecurity,PubMed Health Security 2021,distinct sub-niche - good diversity candidate
+Douglas C Friedman,agricultural/crop biosecurity,PubMed Health Security 2021,distinct sub-niche - good diversity candidate
+Kelsey Lane Warmbrod,biosafety workforce/pandemic response,PubMed Health Security 2021,
+Jennifer Cole,biosafety workforce/pandemic response,PubMed Health Security 2021,
+C Matthew Sharkey,biosafety workforce/pandemic response,PubMed Health Security 2021,same as "Matt Sharkey" below - dedupe before use
+Aparupa Sengupta,biosafety workforce/pandemic response,PubMed Health Security 2021,
+Nancy Connell,biosafety workforce/pandemic response,PubMed Health Security 2021,
+Patricia Delarosa,biosafety workforce/pandemic response,PubMed Health Security 2021,
+James Revill,arms control/BWC (UNIDIR),WebSearch NTI bioweapons collection,UNIDIR-affiliated, not OPP/NTI-funded directly - good independent-control candidate
+Jaroslav Krasny,arms control/BWC (UNIDIR),WebSearch NTI bioweapons collection,UNIDIR-affiliated - good independent-control candidate
+Louison Mazeaud,arms control/BWC (UNIDIR),WebSearch NTI bioweapons collection,UNIDIR-affiliated - good independent-control candidate
+Amanda Moodie Muldowney,arms control/BWC (National Defense University),WebSearch NTI bioweapons collection,NDU-affiliated - good independent-control candidate
+W Seth Carus,bioweapons history/arms control (NDU),WebSearch NTI bioweapons collection,long-standing bioweapons historian predating AIxBio - good control candidate
+Matt Sharkey,biosecurity (RAND resident),WebSearch NTI NextGen competition 2025,RAND-affiliated - RAND is directly OPP-funded for AI-bio work per qualitative fieldwork; exclude from control pool or flag heavily
+Kaitlyn Connors,biosecurity (Georgetown, competition entrant),WebSearch NTI NextGen competition 2025,student-level; early-career, use cautiously for career-stage matching
