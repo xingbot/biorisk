@@ -1,0 +1,15 @@
+ID,DOI,title,metadata_source,references_source,n_references,n_cited_by,openalex_id
+145,10.1371/journal.pcbi.1012975,Dual-use capabilities of concern of biological AI models,oa+cr,crossref,66,83,https://openalex.org/W4410204437
+146,10.1089/apb.2024.0034,Dual-Use Research and Publication Policies: A Comparison of Journals i,oa+cr,crossref,32,7,https://openalex.org/W4404856037
+162,10.3389/fbioe.2025.1537471,"Responsible AI in biotechnology: balancing discovery, innovation and b",oa+cr,crossref,93,73,https://openalex.org/W4407181028
+163,10.1126/science.adu8578,Strengthening nucleic acid biosecurity screening against generative pr,oa+cr,crossref,60,100,https://openalex.org/W4414760252
+166,10.1017/dmp.2025.10120,The Application of Artificial Intelligence in Addressing Biothreats,oa+cr,crossref,43,2,https://openalex.org/W4412414987
+170,10.1111/risa.17691,Toward risk analysis of the impact of artificial intelligence on the d,oa+cr,crossref,27,14,https://openalex.org/W4406228573
+172,10.1089/apb.2024.0060,Virologist Opinions: An Important Component for the Governance of the ,oa+cr,crossref,20,4,https://openalex.org/W4407036403
+214,,Assessing the Accelerated Threat of Bioterrorism in the Age of AI,worklist_only,none,0,0,
+215,10.1038/s44385-025-00021-1,The convergence of AI and synthetic biology: the looming deluge,oa+cr,crossref,65,97,https://openalex.org/W4411909138
+232,10.1016/j.tibtech.2025.09.012,Governance strategies for biological AI: beyond the dual-use dilemma,oa+cr,crossref,9,3,https://openalex.org/W4414867680
+236,10.3389/fbioe.2025.1689753,Why implementation gaps could undermine synthetic nucleic acid oversig,oa+cr,crossref,31,10,https://openalex.org/W4415604644
+238,10.1093/bib/bbaf631.044,"Function-aware biosecurity screening: datasets, benchmarks, and detect",oa+cr,openalex,3,1,https://openalex.org/W4417277127
+244,10.1007/s43681-025-00872-9,"Artificial intelligence and synthetic biology: biosecurity risks, dual",oa+cr,crossref,145,11,https://openalex.org/W4417331602
+253,10.5281/zenodo.15428048,Artificial Intelligence Driven Criminal and National Security Threats ,oa,openalex,14,6,https://openalex.org/W6949665765
